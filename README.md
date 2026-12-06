@@ -91,6 +91,19 @@ npx lean-computer-use
 
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+
+<img src="assets/project-07.png" width="36" height="24" alt=""> **[shared-agent-memory](https://github.com/aunysillyme-dev/shared-agent-memory)**
+
+Give every AI you use the same memory: collect each tool's memory files on your machine, scan them for secrets, and search them all through one MCP tool.
+
+```sh
+npx shared-agent-memory
+```
+
+</td>
+</tr>
 </table>
 
 [More of my repos](https://github.com/aunysillyme?tab=repositories) · [My npm packages](https://www.npmjs.com/~aunysillyme)
