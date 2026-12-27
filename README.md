@@ -106,7 +106,21 @@ npx shared-agent-memory
 </tr>
 </table>
 
-[More of my repos](https://github.com/aunysillyme?tab=repositories) · [My npm packages](https://www.npmjs.com/~aunysillyme)
+### More open-source AI tools & datasets on [@aunysillyme-dev](https://github.com/aunysillyme-dev)
+
+- **[aurascribe](https://github.com/aunysillyme-dev/aurascribe):** free, BYO-key Rust CLI, web app, and MCP server for speaker-named audio/video transcription, synced LRC lyrics, and local SQLite search.
+- **[aunx-decompose](https://github.com/aunysillyme-dev/aunx-decompose):** split complex tasks into checkable units and parallel waves across Claude Code, Codex, Gemini CLI, Cursor, Antigravity, OpenCode, and Hermes (`npx aunx-decompose`).
+- **[aunx-skills](https://github.com/aunysillyme-dev/aunx-skills):** ten portable `SKILL.md` agent skill packs plus Decompose for Claude Code, Codex, Cursor, and Gemini CLI.
+- **[stack](https://github.com/aunysillyme-dev/stack):** curated AI stacks of tools, models, and workflows for video, design, and color as open JSON.
+- **[palettes](https://github.com/aunysillyme-dev/palettes):** open color palette data (hex, OKLCH, WCAG contrast pairs, CSS variables, Tailwind tokens) for designers and AI agents.
+
+### Games & interactive web apps
+
+- **[sketchy-snake](https://github.com/aunysillyme/sketchy-snake)** & **[sketchy-snake-vr](https://github.com/aunysillyme/sketchy-snake-vr):** hand-drawn HTML5 multiplayer snake PWA and 3D WebXR spatial edition (Three.js) for Meta Quest and Apple Vision Pro.
+- **[wat-we-building](https://github.com/aunysillyme/wat-we-building):** five questions that turn an idea into a scoped coding-agent build brief and proof checklist.
+- **[groupthink](https://github.com/aunysillyme/groupthink)** · **[dogpile](https://github.com/aunysillyme/dogpile)** · **[wya](https://github.com/aunysillyme/wya)** · **[seconded](https://github.com/aunysillyme/seconded)** · **[hearsay](https://github.com/aunysillyme/hearsay)** · **[drivepatch](https://github.com/aunysillyme/drivepatch)** · **[abomination](https://github.com/aunysillyme/abomination):** zero-dependency single-file HTML apps and multiplayer games built for Camp AI.
+
+[All personal repos](https://github.com/aunysillyme?tab=repositories) · [aunysillyme-dev org](https://github.com/aunysillyme-dev) · [My npm packages](https://www.npmjs.com/~aunysillyme)
 
 ## <img src="assets/stack.png" width="28" height="28" alt=""> What I work with
 
